@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="مجمع لوسيل السكني من رمال العقارية – مجتمع متكامل على مساحة ٣٨,٠٠٠ م² بوحدات متنوعة ومرافق فاخرة."
+    />
+    <meta
+      name="keywords"
+      content="مجمع لوسيل, رمال العقارية, كمباوند سكني, منتجع سكني, دمياط الجديدة, وحدات فاخرة"
+    />
+    <meta name="author" content="RIMAL Real Estate" />
+
+    <!-- Open Graph Meta Tags -->
+    <meta
+      property="og:title"
+      content="مجمع لوسيل السكني | رمال للاستثمار والتطوير العقاري"
+    />
+    <meta
+      property="og:description"
+      content="مجمع لوسيل السكني – مجتمع متكامل الخدمات في منطقة القرى السياحية بمرافق رياضية وترفيهية متطورة."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="../images/leciel/leciel.jpeg" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+
+    <title>
+      مجمع لوسيل السكني | رمال للاستثمار والتطوير العقاري | RIMAL Real Estate
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="assets/show.css" />
+    <style>
+      /* ==================== LeCiel Page Specific Styles ==================== */
+      /* These styles provide additional polish and cross-browser compatibility */
+
+      /* Cross-browser compatibility fixes */
+      * {
+        -webkit-box-sizing: border-box;
+        -moz-box-sizing: border-box;
+        box-sizing: border-box;
+      }
+
+      /* Ensure smooth scrolling works across browsers */
+      html {
+        scroll-behavior: smooth;
+        -webkit-text-size-adjust: 100%;
+        -ms-text-size-adjust: 100%;
+      }
+
+      /* Flexbox fallbacks for older browsers */
+      .intro-content-wrapper,
+      .overview-stats,
+      .amenities-grid {
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: -webkit-flex;
+        display: flex;
+        -webkit-flex-wrap: wrap;
+        -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+      }
+
+      /* Grid fallback for older browsers */
+      @supports not (display: grid) {
+        .intro-content-wrapper,
+        .overview-stats,
+        .amenities-grid {
+          display: -webkit-box;
+          display: -ms-flexbox;
+          display: flex;
+          -webkit-flex-wrap: wrap;
+          -ms-flex-wrap: wrap;
+          flex-wrap: wrap;
+        }
+      }
+
+      /* Skip to main content link styling */
+      .skip-to-main:focus {
+        position: fixed !important;
+        top: 10px !important;
+        left: 10px !important;
+        background: var(--navy-blue);
+        color: var(--white);
+        padding: 10px 20px;
+        border-radius: 5px;
+        z-index: 9999 !important;
+        text-decoration: none;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+      }
+
+      /* Responsive image optimization */
+      img {
+        max-width: 100%;
+        height: auto;
+      }
+
+      /* Touch-friendly button sizing for mobile */
+      @media (max-width: 768px) {
+        button,
+        a.social-link,
+        .nav-link {
+          min-height: 44px;
+          min-width: 44px;
+        }
+      }
+
+      /* Prevent text overflow on small screens */
+      @media (max-width: 480px) {
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+          word-wrap: break-word;
+          overflow-wrap: break-word;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="show-page" data-project="leciel">
+    <!-- Skip to main content link for accessibility -->
+    <a
+      href="#home"
+      class="skip-to-main"
+      style="position: absolute; left: -9999px; z-index: 999"
+      >Skip to main content</a
+    >
+
+    <!-- Navigation -->
+    <nav
+      class="navbar"
+      id="navbar"
+      role="navigation"
+      aria-label="Main navigation"
+    >
+      <div class="container">
+        <div class="nav-wrapper">
+          <div class="logo">
+            <a href="../index.html">
+              <span class="logo-text" data-lang-key="logo_text">رمال</span>
+              <span class="logo-subtext" data-lang-key="logo_subtext"
+                >للاستثمار والتطوير العقاري</span
+              >
+            </a>
+          </div>
+          <button class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <ul class="nav-menu" id="navMenu">
+            <li>
+              <a
+                href="../index.html#home"
+                class="nav-link"
+                data-lang-key="nav_home"
+                >الرئيسية</a
+              >
+            </li>
+            <li>
+              <a
+                href="../index.html#about"
+                class="nav-link"
+                data-lang-key="nav_about"
+                >من نحن</a
+              >
+            </li>
+            <li>
+              <a
+                href="../index.html#ceo"
+                class="nav-link"
+                data-lang-key="nav_ceo"
+                >المؤسس</a
+              >
+            </li>
+            <li>
+              <a
+                href="../index.html#gallery"
+                class="nav-link"
+                data-lang-key="nav_gallery"
+                >معرض الصور</a
+              >
+            </li>
+            <li>
+              <a
+                href="../index.html#services"
+                class="nav-link"
+                data-lang-key="nav_services"
+                >خدماتنا</a
+              >
+            </li>
+            <li>
+              <a
+                href="../index.html#projects"
+                class="nav-link"
+                data-lang-key="nav_projects"
+                >مشاريعنا</a
+              >
+            </li>
+            <li>
+              <a
+                href="../index.html#contact"
+                class="nav-link"
+                data-lang-key="nav_contact"
+                >تواصل معنا</a
+              >
+            </li>
+            <li class="lang-switcher-item">
+              <button id="langSwitcher" class="lang-switcher-btn">
+                <i class="fas fa-language"></i>
+                <span id="currentLang">EN</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section with Background Image -->
+    <section id="home" class="hero hero-with-image" role="banner">
+      <div class="hero-image-container">
+        <img
+          src="../images/leciel/leciel.jpeg"
+          alt="LeCiel Compound - Luxury Integrated Community"
+          class="hero-background-image"
+          loading="eager"
+          fetchpriority="high"
+        />
+        <div class="hero-overlay" aria-hidden="true"></div>
+      </div>
+
+      <!-- Animated Shapes for Visual Interest -->
+      <div class="animated-shapes" aria-hidden="true">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+        <div class="shape shape-5"></div>
+        <div class="shape shape-6"></div>
+        <div class="shape shape-7"></div>
+        <div class="shape shape-8"></div>
+      </div>
+
+      <!-- Hero Pattern Overlay -->
+      <div class="hero-pattern" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero-content">
+          <h1 class="hero-title" data-lang-key="leciel_hero_title">
+            مجمع لوسيل السكني
+          </h1>
+          <p class="hero-description" data-lang-key="leciel_hero_description">
+            مجتمع متكامل الخدمات في منطقة القرى السياحية بالحي الأكثر تميّزًا
+            بمرافق رياضية وترفيهية متطورة.
+          </p>
+          <div class="hero-caption" data-lang-key="leciel_master_plan_caption">
+            مجمع لوسيل السكني - تصميم معماري راقٍ ومتكامل
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Indicator -->
+      <div class="scroll-indicator" aria-hidden="true">
+        <div class="mouse">
+          <div class="wheel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Introduction Section with Image -->
+    <main id="main-content" role="main">
+      <section id="project-intro" class="intro-section">
+        <div class="container">
+          <div class="intro-content-wrapper">
+            <div class="intro-image">
+              <div class="image-frame">
+                <img
+                  src="../images/leciel/leciel2.jpeg"
+                  alt="LeCiel Compound Facilities"
+                  class="intro-pool-image"
+                  loading="lazy"
+                  width="800"
+                  height="600"
+                />
+                <div class="image-caption" data-lang-key="leciel_pool_caption">
+                  مجمع لوسيل السكني - المرافق الرياضية والترفيهية
+                </div>
+              </div>
+            </div>
+            <div class="intro-text">
+              <h2 class="intro-title" data-lang-key="leciel_intro_title">
+                مجمع لوسيل في منطقة القرى السياحية
+              </h2>
+              <p class="intro-description" data-lang-key="leciel_intro_desc">
+                يقع مجمع لوسيل السكني في منطقة القرى السياحية بالحي الأكثر
+                تميّزًا، ليقدّم تجربة سكنية متكاملة في موقع استراتيجي مميز. يمتد
+                المشروع على مساحة إجمالية ٣٨,٠٠٠ م²، صُمم ليكون مجتمعًا
+                متكامل الخدمات وسط طبيعة خلّابة ومساحات خضراء واسعة.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Project Overview Section with Statistics -->
+      <section id="project-overview" class="overview-section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title" data-lang-key="leciel_overview_title">
+              على مساحة ٣٨,٠٠٠ م²
+            </h2>
+          </div>
+          <div class="overview-stats">
+            <div class="stat-card">
+              <div class="stat-icon">
+                <i class="fas fa-ruler-combined"></i>
+              </div>
+              <h3 class="stat-number" data-lang-key="leciel_stat_1_title">
+                ٣٨,٠٠٠ م²
+              </h3>
+              <p class="stat-description" data-lang-key="leciel_stat_1_desc">
+                مساحة المشروع الإجمالية
+              </p>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon">
+                <i class="fas fa-leaf"></i>
+              </div>
+              <h3 class="stat-number" data-lang-key="leciel_stat_2_title">
+                ٨٠٪
+              </h3>
+              <p class="stat-description" data-lang-key="leciel_stat_2_desc">
+                خدمات ومسطحات خضراء
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Lifestyle and Brand Section with Lifestyle Image -->
+      <section id="lifestyle" class="lifestyle-section">
+        <div class="lifestyle-container">
+          <div class="lifestyle-image-wrapper">
+            <img
+              src="../images/leciel/leciel3.jpeg"
+              alt="LeCiel Lifestyle - Modern Living Experience"
+              class="lifestyle-image"
+              loading="lazy"
+              width="1200"
+              height="800"
+            />
+            <div class="lifestyle-overlay"></div>
+          </div>
+          <div class="lifestyle-content">
+            <h2 class="lifestyle-title" data-lang-key="leciel_lifestyle_title">
+              تجربة حياة استثنائية
+            </h2>
+            <p
+              class="lifestyle-description"
+              data-lang-key="leciel_lifestyle_desc"
+            >
+              استمتع بنمط حياة فريد في مجتمع متكامل الخدمات مع مرافق رياضية
+              وترفيهية متطورة
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Location Section with Real Estate Map -->
+      <section id="location" class="location-section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title" data-lang-key="leciel_location_title">
+              الموقع
+            </h2>
+            <p
+              class="section-description"
+              data-lang-key="leciel_location_desc"
+            >
+              موقع استراتيجي في منطقة القرى السياحية
+            </p>
+          </div>
+          <div class="location-map-wrapper">
+            <img
+              src="../images/leciel/leciel4.jpeg"
+              alt="LeCiel Location - Tourist Village Area"
+              class="location-map"
+              loading="lazy"
+              width="1000"
+              height="750"
+            />
+            <div class="map-caption" data-lang-key="leciel_map_caption">
+              خريطة الموقع - مجمع لوسيل في منطقة القرى السياحية
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- Project Specifications Section -->
+      <section id="specifications" class="services-section">
+        <div class="container">
+        <div class="section-header">
+          <span class="section-label" data-lang-key="specifications_label"
+            >المواصفات</span
+          >
+          <h2 class="section-title" data-lang-key="specifications_title">
+            مواصفات المشروع
+          </h2>
+          <div class="section-divider"></div>
+          <p
+            class="section-description"
+            data-lang-key="leciel_specifications_description"
+          >
+            اكتشف كل ما يميز مجمع لوسيل السكني من وحدات متنوعة ومرافق رياضية
+            وترفيهية متطورة.
+          </p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-home"></i>
+            </div>
+            <h3 data-lang-key="leciel_spec_1_title">تنوع الوحدات</h3>
+            <p data-lang-key="leciel_spec_1_desc">
+              مجموعة متنوعة من الوحدات السكنية لتناسب جميع الاحتياجات.
+            </p>
+            <ul class="service-features">
+              <li>
+                <i class="fas fa-check"></i>
+                <span data-lang-key="leciel_spec_1_item_1"
+                  >فيلات تاون بتصميمات عصرية</span
+                >
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span data-lang-key="leciel_spec_1_item_2"
+                  >فيلات توين للعائلات</span
+                >
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span data-lang-key="leciel_spec_1_item_3"
+                  >فيلات مستقلة و عمارات سكنية</span
+                >
+              </li>
+            </ul>
+            <div class="service-overlay"></div>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-map-marked-alt"></i>
+            </div>
+            <h3 data-lang-key="leciel_spec_2_title">الموقع والتصميم</h3>
+            <p data-lang-key="leciel_spec_2_desc">
+              موقع متميّز وتصميم راقٍ في منطقة القرى السياحية.
+            </p>
+            <ul class="service-features">
+              <li>
+                <i class="fas fa-check"></i>
+                <span data-lang-key="leciel_spec_2_item_1"
+                  >في منطقة القرى السياحية بالحي الأكثر تميّزًا</span
+                >
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span data-lang-key="leciel_spec_2_item_2"
+                  >مساحة إجمالية ٣٨,٠٠٠ م²</span
+                >
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span data-lang-key="leciel_spec_2_item_3"
+                  >تصميم معماري راقٍ وحديث</span
+                >
+              </li>
+            </ul>
+            <div class="service-overlay"></div>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-dumbbell"></i>
+            </div>
+            <h3 data-lang-key="leciel_spec_3_title">النادي الرياضي</h3>
+            <p data-lang-key="leciel_spec_3_desc">
+              أول كومباوند يحتوي على نادي رياضي متكامل خاص بالمجمع.
+            </p>
+            <ul class="service-features">
+              <li>
+                <i class="fas fa-check"></i>
+                <span data-lang-key="leciel_spec_3_item_1"
+                  >نادي رياضي متكامل</span
+                >
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span data-lang-key="leciel_spec_3_item_2"
+                  >جيم مجهز بأحدث الأجهزة</span
+                >
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span data-lang-key="leciel_spec_3_item_3"
+                  >Spa خاص بالمجمع للاسترخاء</span
+                >
+              </li>
+            </ul>
+            <div class="service-overlay"></div>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-swimming-pool"></i>
+            </div>
+            <h3 data-lang-key="leciel_spec_4_title">المرافق المائية</h3>
+            <p data-lang-key="leciel_spec_4_desc">
+              حمامات سباحة نصف أوليمبية للاستمتاع والاستجمام.
+            </p>
+            <ul class="service-features">
+              <li>
+                <i class="fas fa-check"></i>
+                <span data-lang-key="leciel_spec_4_item_1"
+                  >حمامات سباحة نصف أوليمبية</span
+                >
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span data-lang-key="leciel_spec_4_item_2"
+                  >مرافق مائية متطورة</span
+                >
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span data-lang-key="leciel_spec_4_item_3"
+                  >مناطق استجمام وترفيه</span
+                >
+              </li>
+            </ul>
+            <div class="service-overlay"></div>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-store"></i>
+            </div>
+            <h3 data-lang-key="leciel_spec_5_title">المول التجاري</h3>
+            <p data-lang-key="leciel_spec_5_desc">
+              مول تجاري لتلبية كافة احتياجات السكان.
+            </p>
+            <ul class="service-features">
+              <li>
+                <i class="fas fa-check"></i>
+                <span data-lang-key="leciel_spec_5_item_1"
+                  >مول تجاري متكامل</span
+                >
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span data-lang-key="leciel_spec_5_item_2"
+                  >محلات وخدمات يومية</span
+                >
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span data-lang-key="leciel_spec_5_item_3"
+                  >سهولة الوصول لجميع الخدمات</span
+                >
+              </li>
+            </ul>
+            <div class="service-overlay"></div>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <h3 data-lang-key="leciel_spec_6_title">الأمن والصيانة</h3>
+            <p data-lang-key="leciel_spec_6_desc">
+              أمن وحراسة وصيانة على مدار ٢٤ ساعة لضمان راحة السكان.
+            </p>
+            <ul class="service-features">
+              <li>
+                <i class="fas fa-check"></i>
+                <span data-lang-key="leciel_spec_6_item_1"
+                  >أمن وحراسة على مدار ٢٤ ساعة</span
+                >
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span data-lang-key="leciel_spec_6_item_2"
+                  >خدمات صيانة مستمرة</span
+                >
+              </li>
+              <li>
+                <i class="fas fa-check"></i>
+                <span data-lang-key="leciel_spec_6_item_3"
+                  >نظام أمني متكامل</span
+                >
+              </li>
+            </ul>
+            <div class="service-overlay"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="contact-section">
+        <div class="container">
+        <div class="section-header">
+          <span class="section-label" data-lang-key="contact_label"
+            >تواصل معنا</span
+          >
+          <h2 class="section-title" data-lang-key="contact_title">
+            ابدأ رحلتك العقارية معنا
+          </h2>
+          <div class="section-divider"></div>
+          <p class="section-description" data-lang-key="contact_description">
+            نحن هنا لمساعدتك في تحقيق أهدافك العقارية
+          </p>
+        </div>
+        <div class="contact-content">
+          <div class="contact-info">
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <h3 data-lang-key="contact_address_title">العنوان</h3>
+              <p data-lang-key="contact_address">
+                بيت الوطن<br />شارع صلاح سالم<br />156 B
+              </p>
+            </div>
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="fas fa-phone-alt"></i>
+              </div>
+              <h3 data-lang-key="contact_phone_title">الهاتف</h3>
+              <p dir="ltr">010 66053511</p>
+              <p data-lang-key="contact_phone_hours">
+                متاح من 9 صباحاً - 8 مساءً
+              </p>
+            </div>
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <h3 data-lang-key="contact_email_title">البريد الإلكتروني</h3>
+              <p>rimalrealestate1@gmail.com</p>
+              <p data-lang-key="contact_email_response">نرد خلال 24 ساعة</p>
+            </div>
+            <div class="social-links">
+              <a
+                href="https://www.facebook.com/people/RIMAL/100064050394551/"
+                target="_blank"
+                class="social-link"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a
+                href="https://www.instagram.com/rimal.new.damietta?igsh=MW5uaWloYjV2ajg1OQ%3D%3D&utm_source=qr"
+                target="_blank"
+                class="social-link"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a
+                href="https://wa.me/201066053511"
+                target="_blank"
+                class="social-link"
+                ><i class="fab fa-whatsapp"></i
+              ></a>
+              <a
+                href="http://www.linkedin.com/in/rimal-real-estate-0bb383204"
+                target="_blank"
+                class="social-link"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+              <a
+                href="https://x.com/rimal_realestat?s=21"
+                target="_blank"
+                class="social-link"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a
+                href="https://www.tiktok.com/@rimal_real_estate?_t=zs-90w6dgp7bzg&_r=1"
+                target="_blank"
+                class="social-link"
+                ><i class="fab fa-tiktok"></i
+              ></a>
+              <a
+                href="https://youtube.com/@rimal-00?si=zfa1Ic6PKFDslXCp"
+                target="_blank"
+                class="social-link"
+                ><i class="fab fa-youtube"></i
+              ></a>
+            </div>
+          </div>
+          <div class="contact-form-wrapper">
+            <form
+              class="contact-form"
+              id="contactForm"
+              action="https://formsubmit.co/rimalrealestate1@gmail.com"
+              method="POST"
+            >
+              <!-- FormSubmit Configuration -->
+              <input type="hidden" name="form-type" value="contact" />
+              <input type="hidden" name="_captcha" value="false" />
+              <input
+                type="hidden"
+                name="_subject"
+                value="رسالة جديدة من موقع رمال العقارية"
+              />
+              <input type="hidden" name="_template" value="table" />
+              <input
+                type="hidden"
+                name="_autoresponse"
+                value="شكراً لتواصلك مع رمال للاستثمار والتطوير العقاري. سنقوم بالرد عليك في أقرب وقت ممكن."
+              />
+
+              <div class="form-group">
+                <label for="name" data-lang-key="form_name">الاسم</label>
+                <input type="text" id="name" name="name" required />
+                <i class="fas fa-user"></i>
+              </div>
+              <div class="form-group">
+                <label for="email" data-lang-key="form_email"
+                  >البريد الإلكتروني</label
+                >
+                <input type="email" id="email" name="email" required />
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="form-group">
+                <label for="phone" data-lang-key="form_phone">رقم الهاتف</label>
+                <input type="tel" id="phone" name="phone" required />
+                <i class="fas fa-phone"></i>
+              </div>
+              <div class="form-group full-width">
+                <label for="message" data-lang-key="form_message">رسالتك</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  required
+                ></textarea>
+                <i class="fas fa-comment"></i>
+              </div>
+              <button type="submit" class="submit-btn">
+                <span data-lang-key="form_submit">إرسال الرسالة</span>
+                <i class="fas fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3415.6745!2d31.658!3d31.452278!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMzHCsDI3JzA4LjIiTiAzMcKwMzknMzguNCJF!5e0!3m2!1sar!2seg!4v1234567890"
+            width="100%"
+            height="450"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+          >
+          </iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <div class="footer-logo">
+              <span class="logo-text" data-lang-key="logo_text">رمال</span>
+              <span class="logo-subtext" data-lang-key="logo_subtext"
+                >للاستثمار والتطوير العقاري</span
+              >
+            </div>
+            <p data-lang-key="footer_description">
+              شريكك الموثوق في التطوير العقاري بدمياط الجديدة. نقدم حلول عقارية
+              مبتكرة تناسب جميع احتياجات عملائنا.
+            </p>
+          </div>
+          <div class="footer-column">
+            <h3 data-lang-key="footer_quick_links">روابط سريعة</h3>
+            <ul>
+              <li>
+                <a href="../index.html#home" data-lang-key="nav_home"
+                  >الرئيسية</a
+                >
+              </li>
+              <li>
+                <a href="../index.html#about" data-lang-key="nav_about"
+                  >من نحن</a
+                >
+              </li>
+              <li>
+                <a href="../index.html#services" data-lang-key="nav_services"
+                  >خدماتنا</a
+                >
+              </li>
+              <li>
+                <a href="../index.html#projects" data-lang-key="nav_projects"
+                  >مشاريعنا</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3 data-lang-key="footer_services">خدماتنا</h3>
+            <ul>
+              <li>
+                <a
+                  href="../index.html#services"
+                  data-lang-key="footer_service_1"
+                  >شراء العقارات</a
+                >
+              </li>
+              <li>
+                <a
+                  href="../index.html#services"
+                  data-lang-key="footer_service_2"
+                  >بيع العقارات</a
+                >
+              </li>
+              <li>
+                <a
+                  href="../index.html#services"
+                  data-lang-key="footer_service_3"
+                  >تبديل العقارات</a
+                >
+              </li>
+              <li>
+                <a
+                  href="../index.html#services"
+                  data-lang-key="footer_service_4"
+                  >الاستشارات العقارية</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3 data-lang-key="footer_contact">تواصل معنا</h3>
+            <ul class="contact-list">
+              <li>
+                <i class="fas fa-map-marker-alt"></i>
+                <span data-lang-key="contact_address"
+                  >بيت الوطن - شارع صلاح سالم - 156 B</span
+                >
+              </li>
+              <li>
+                <i class="fas fa-phone"></i> <span dir="ltr">010 66053511</span>
+              </li>
+              <li>
+                <i class="fas fa-envelope"></i> rimalrealestate1@gmail.com
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p data-lang-key="footer_copyright">
+            &copy; 2025 رمال للاستثمار والتطوير العقاري. جميع الحقوق محفوظة.
+          </p>
+          <div class="footer-social">
+            <a
+              href="https://www.facebook.com/people/RIMAL/100064050394551/"
+              target="_blank"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a
+              href="https://www.instagram.com/rimal.new.damietta?igsh=MW5uaWloYjV2ajg1OQ%3D%3D&utm_source=qr"
+              target="_blank"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="https://wa.me/201066053511" target="_blank"
+              ><i class="fab fa-whatsapp"></i
+            ></a>
+            <a
+              href="http://www.linkedin.com/in/rimal-real-estate-0bb383204"
+              target="_blank"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+            <a href="https://x.com/rimal_realestat?s=21" target="_blank"
+              ><i class="fab fa-twitter"></i
+            ></a>
+            <a
+              href="https://www.tiktok.com/@rimal_real_estate?_t=zs-90w6dgp7bzg&_r=1"
+              target="_blank"
+              ><i class="fab fa-tiktok"></i
+            ></a>
+            <a
+              href="https://youtube.com/@rimal-00?si=zfa1Ic6PKFDslXCp"
+              target="_blank"
+              ><i class="fab fa-youtube"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="scroll-to-top" aria-label="Scroll to top">
+      <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- Scripts -->
+    <!-- Main site JavaScript - includes language switching and base functionality -->
+    <script src="../script.js"></script>
+    <!-- Show page specific JavaScript - includes animations and project translations -->
+    <script src="assets/show.js"></script>
+  </body>
+</html>

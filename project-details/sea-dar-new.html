@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="اكتشف تفاصيل كمباوند Sea Dar من رمال العقارية – مجتمع متكامل على البحر مباشرة على مساحة 40 فدان."
+    />
+    <meta
+      name="keywords"
+      content="Sea Dar, رمال العقارية, مشروع ساحلي, كمباوند بحرى, دمياط الجديدة, منتجع سكني, خدمات شاطئية"
+    />
+    <meta name="author" content="RIMAL Real Estate" />
+    <meta
+      property="og:title"
+      content="كمباوند Sea Dar | رمال للاستثمار والتطوير العقاري"
+    />
+    <meta
+      property="og:description"
+      content="كمباوند Sea Dar – الأكثر تميزًا على البحر مباشرة بخدمات شاطئية ومرافق رياضية متكاملة."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="../images/sea-dar/sea-dar1.jpeg" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <title>
+      كمباوند Sea Dar | رمال للاستثمار والتطوير العقاري | RIMAL Real Estate
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="assets/show.css" />
+    <style>
+      /* ==================== Sea Dar Page Specific Styles ==================== */
+      /* These styles provide additional polish and cross-browser compatibility */
+
+      /* Cross-browser compatibility fixes */
+      * {
+        -webkit-box-sizing: border-box;
+        -moz-box-sizing: border-box;
+        box-sizing: border-box;
+      }
+
+      /* Ensure smooth scrolling works across browsers */
+      html {
+        scroll-behavior: smooth;
+        -webkit-text-size-adjust: 100%;
+        -ms-text-size-adjust: 100%;
+      }
+
+      /* Flexbox fallbacks for older browsers */
+      .intro-content-wrapper,
+      .overview-stats,
+      .amenities-grid {
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: -webkit-flex;
+        display: flex;
+        -webkit-flex-wrap: wrap;
+        -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+      }
+
+      /* Grid fallback for older browsers */
+      @supports not (display: grid) {
+        .intro-content-wrapper,
+        .overview-stats,
+        .amenities-grid {
+          display: -webkit-box;
+          display: -ms-flexbox;
+          display: flex;
+          -webkit-flex-wrap: wrap;
+          -ms-flex-wrap: wrap;
+          flex-wrap: wrap;
+        }
+      }
+
+      /* Skip to main content link styling */
+      .skip-to-main:focus {
+        position: fixed !important;
+        top: 10px !important;
+        left: 10px !important;
+        background: var(--navy-blue);
+        color: var(--white);
+        padding: 10px 20px;
+        border-radius: 5px;
+        z-index: 9999 !important;
+        text-decoration: none;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+      }
+
+      /* Responsive image optimization */
+      img {
+        max-width: 100%;
+        height: auto;
+      }
+
+      /* Touch-friendly button sizing for mobile */
+      @media (max-width: 768px) {
+        button,
+        a.social-link,
+        .nav-link {
+          min-height: 44px;
+          min-width: 44px;
+        }
+      }
+
+      /* Prevent text overflow on small screens */
+      @media (max-width: 480px) {
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+          word-wrap: break-word;
+          overflow-wrap: break-word;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="show-page" data-project="sea-dar">
+    <!-- Skip to main content link for accessibility -->
+    <a
+      href="#home"
+      class="skip-to-main"
+      style="position: absolute; left: -9999px; z-index: 999"
+      >Skip to main content</a
+    >
+
+    <!-- Navigation -->
+    <nav
+      class="navbar"
+      id="navbar"
+      role="navigation"
+      aria-label="Main navigation"
+    >
+      <div class="container">
+        <div class="nav-wrapper">
+          <div class="logo">
+            <a href="../index.html" aria-label="RIMAL Real Estate - Home">
+              <span class="logo-text" data-lang-key="logo_text">رمال</span>
+              <span class="logo-subtext" data-lang-key="logo_subtext"
+                >للاستثمار والتطوير العقاري</span
+              >
+            </a>
+          </div>
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="navMenu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <ul class="nav-menu" id="navMenu">
+            <li>
+              <a
+                href="../index.html#home"
+                class="nav-link"
+                data-lang-key="nav_home"
+                >الرئيسية</a
+              >
+            </li>
+            <li>
+              <a
+                href="../index.html#about"
+                class="nav-link"
+                data-lang-key="nav_about"
+                >من نحن</a
+              >
+            </li>
+            <li>
+              <a
+                href="../index.html#ceo"
+                class="nav-link"
+                data-lang-key="nav_ceo"
+                >المؤسس</a
+              >
+            </li>
+            <li>
+              <a
+                href="../index.html#gallery"
+                class="nav-link"
+                data-lang-key="nav_gallery"
+                >معرض الصور</a
+              >
+            </li>
+            <li>
+              <a
+                href="../index.html#services"
+                class="nav-link"
+                data-lang-key="nav_services"
+                >خدماتنا</a
+              >
+            </li>
+            <li>
+              <a
+                href="../index.html#projects"
+                class="nav-link"
+                data-lang-key="nav_projects"
+                >مشاريعنا</a
+              >
+            </li>
+            <li>
+              <a href="#contact" class="nav-link" data-lang-key="nav_contact"
+                >تواصل معنا</a
+              >
+            </li>
+            <li class="lang-switcher-item">
+              <button
+                id="langSwitcher"
+                class="lang-switcher-btn"
+                aria-label="Switch language"
+              >
+                <i class="fas fa-language" aria-hidden="true"></i>
+                <span id="currentLang">EN</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section with Master Plan Image -->
+    <section id="home" class="hero hero-with-image" role="banner">
+      <div class="hero-image-container">
+        <img
+          src="../images/sea-dar/sea-dar1.jpeg"
+          alt="Sea Dar Master Plan - Complete Project Layout with Plot Numbers"
+          class="hero-background-image"
+          loading="eager"
+          fetchpriority="high"
+        />
+        <div class="hero-overlay" aria-hidden="true"></div>
+      </div>
+
+      <!-- Animated Shapes for Visual Interest -->
+      <div class="animated-shapes" aria-hidden="true">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+        <div class="shape shape-5"></div>
+        <div class="shape shape-6"></div>
+        <div class="shape shape-7"></div>
+        <div class="shape shape-8"></div>
+      </div>
+
+      <!-- Hero Pattern Overlay -->
+      <div class="hero-pattern" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero-content">
+          <h1 class="hero-title" data-lang-key="sea_dar_hero_title">
+            كمباوند Sea Dar
+          </h1>
+          <p class="hero-description" data-lang-key="sea_dar_hero_description">
+            الأكثر تميّزًا على البحر مباشرة 🌊
+          </p>
+          <div class="hero-caption" data-lang-key="sea_dar_master_plan_caption">
+            مخطط المشروع الكامل مع أرقام القطع - تصميم معماري
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Indicator -->
+      <div class="scroll-indicator" aria-hidden="true">
+        <div class="mouse">
+          <div class="wheel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Introduction Section with Swimming Pool Image -->
+    <main id="main-content" role="main">
+      <section id="project-intro" class="intro-section">
+        <div class="container">
+          <div class="intro-content-wrapper">
+            <div class="intro-image">
+              <div class="image-frame">
+                <img
+                  src="../images/sea-dar/sea-dar2.jpeg"
+                  alt="Sea Dar Swimming Pool and Residential Complex"
+                  class="intro-pool-image"
+                  loading="lazy"
+                  width="800"
+                  height="600"
+                />
+                <div class="image-caption" data-lang-key="sea_dar_pool_caption">
+                  مجمع سي دار السكني - حمام السباحة والفلل
+                </div>
+              </div>
+            </div>
+            <div class="intro-text">
+              <h2 class="intro-title" data-lang-key="sea_dar_intro_title">
+                قرية سي دار على شاطئ البحر مباشرة
+              </h2>
+              <p class="intro-description" data-lang-key="sea_dar_intro_desc">
+                تقع قريه سي دار "قريه رقم 1" على شاطئ البحر مباشره بمدينه دمياط
+                الجديده. فكره المشروع: مجتمع مثالي يتمتع باعلي درجات الرفاهيه
+                ومساحه معيشيه مصممه بعنايه توفر الراحه لك ولعائلتك مزوده بكافه
+                الخدمات الغير مسبوقه لضمان افضل تجربه حياتيه
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Project Overview Section with Statistics -->
+      <section id="project-overview" class="overview-section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title" data-lang-key="sea_dar_overview_title">
+              على مساحة ٤٠ فدان
+            </h2>
+          </div>
+          <div class="overview-stats">
+            <div class="stat-card">
+              <div class="stat-icon">
+                <i class="fas fa-water"></i>
+              </div>
+              <h3 class="stat-number" data-lang-key="sea_dar_stat_1_title">
+                ١٩ فدان
+              </h3>
+              <p class="stat-description" data-lang-key="sea_dar_stat_1_desc">
+                خدمات شاطئية
+              </p>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon">
+                <i class="fas fa-building"></i>
+              </div>
+              <h3 class="stat-number" data-lang-key="sea_dar_stat_2_title">
+                ٢١ فدان
+              </h3>
+              <p class="stat-description" data-lang-key="sea_dar_stat_2_desc">
+                مبانٍ بنسبة بنائية ٢٢.٥٪
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Amenities Section -->
+      <section id="amenities" class="amenities-section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title" data-lang-key="sea_dar_amenities_title">
+              أهم ما يميز المشروع خدماته الفريدة
+            </h2>
+          </div>
+          <div class="amenities-grid">
+            <!-- Beach Services -->
+            <div class="amenity-category">
+              <h3 class="category-title" data-lang-key="sea_dar_beach_services">
+                الخدمات الشاطئية
+              </h3>
+              <ul class="amenity-list">
+                <li class="amenity-item">
+                  <i class="fas fa-mosque"></i>
+                  <span data-lang-key="sea_dar_amenity_1">مسجد</span>
+                </li>
+                <li class="amenity-item">
+                  <i class="fas fa-swimming-pool"></i>
+                  <span data-lang-key="sea_dar_amenity_2"
+                    >٣ حمامات سباحة Outdoor</span
+                  >
+                </li>
+                <li class="amenity-item">
+                  <i class="fas fa-water"></i>
+                  <span data-lang-key="sea_dar_amenity_3">٤ بحيرات صناعية</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Sports Complex -->
+            <div class="amenity-category">
+              <h3 class="category-title" data-lang-key="sea_dar_sports_complex">
+                مجمع ملاعب متكامل
+              </h3>
+              <ul class="amenity-list">
+                <li class="amenity-item">
+                  <i class="fas fa-futbol"></i>
+                  <span data-lang-key="sea_dar_amenity_4">ملعب كرة قدم</span>
+                </li>
+                <li class="amenity-item">
+                  <i class="fas fa-table-tennis"></i>
+                  <span data-lang-key="sea_dar_amenity_5">ملعب بادل</span>
+                </li>
+                <li class="amenity-item">
+                  <i class="fas fa-volleyball-ball"></i>
+                  <span data-lang-key="sea_dar_amenity_6">ملعبين تنس</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Activity Tracks -->
+            <div class="amenity-category">
+              <h3
+                class="category-title"
+                data-lang-key="sea_dar_activity_tracks"
+              >
+                المسارات والأنشطة
+              </h3>
+              <ul class="amenity-list">
+                <li class="amenity-item">
+                  <i class="fas fa-running"></i>
+                  <span data-lang-key="sea_dar_amenity_7">تراك للجري</span>
+                </li>
+                <li class="amenity-item">
+                  <i class="fas fa-biking"></i>
+                  <span data-lang-key="sea_dar_amenity_8">تراك للدراجات</span>
+                </li>
+                <li class="amenity-item">
+                  <i class="fas fa-dumbbell"></i>
+                  <span data-lang-key="sea_dar_amenity_9">Outdoor Gym</span>
+                </li>
+                <li class="amenity-item">
+                  <i class="fas fa-skating"></i>
+                  <span data-lang-key="sea_dar_amenity_10">منطقة Skating</span>
+                </li>
+                <li class="amenity-item">
+                  <i class="fas fa-child"></i>
+                  <span data-lang-key="sea_dar_amenity_11"
+                    >منطقة ألعاب أطفال</span
+                  >
+                </li>
+                <li class="amenity-item">
+                  <i class="fas fa-film"></i>
+                  <span data-lang-key="sea_dar_amenity_12">سينما شاطئية</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Club House -->
+            <div class="amenity-category">
+              <h3 class="category-title" data-lang-key="sea_dar_club_house">
+                الـ Club House
+              </h3>
+              <ul class="amenity-list">
+                <li class="amenity-item">
+                  <i class="fas fa-swimming-pool"></i>
+                  <span data-lang-key="sea_dar_amenity_13"
+                    >حمام سباحة مغطى ومُدفأ خاص بالسيدات</span
+                  >
+                </li>
+                <li class="amenity-item">
+                  <i class="fas fa-spa"></i>
+                  <span data-lang-key="sea_dar_amenity_14"
+                    >نادي صحي متكامل (Sauna – Jacuzzi – Spa)</span
+                  >
+                </li>
+                <li class="amenity-item">
+                  <i class="fas fa-baby"></i>
+                  <span data-lang-key="sea_dar_amenity_15">حضانة للأطفال</span>
+                </li>
+                <li class="amenity-item">
+                  <i class="fas fa-clinic-medical"></i>
+                  <span data-lang-key="sea_dar_amenity_16"
+                    >عيادة طبية مجهّزة</span
+                  >
+                </li>
+                <li class="amenity-item">
+                  <i class="fas fa-ambulance"></i>
+                  <span data-lang-key="sea_dar_amenity_17"
+                    >سيارة إسعاف متواجدة ٢٤ ساعة</span
+                  >
+                </li>
+                <li class="amenity-item">
+                  <i class="fas fa-shield-alt"></i>
+                  <span data-lang-key="sea_dar_amenity_18"
+                    >خدمات أمن وحراسة على مدار اليوم</span
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <!-- Residential -->
+            <div class="amenity-category">
+              <h3 class="category-title" data-lang-key="sea_dar_residential">
+                الجانب السكني
+              </h3>
+              <ul class="amenity-list">
+                <li class="amenity-item">
+                  <i class="fas fa-home"></i>
+                  <span data-lang-key="sea_dar_amenity_19"
+                    >وحدات سكنية كاملة التشطيب</span
+                  >
+                </li>
+                <li class="amenity-item">
+                  <i class="fas fa-ruler-combined"></i>
+                  <span data-lang-key="sea_dar_amenity_20"
+                    >مساحات متنوعة تناسب كل الاحتياجات</span
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Lifestyle and Brand Section with Lifestyle Image -->
+      <section id="lifestyle" class="lifestyle-section">
+        <div class="lifestyle-container">
+          <div class="lifestyle-image-wrapper">
+            <img
+              src="../images/sea-dar/sea-dar3.jpeg"
+              alt="Sea Dar Lifestyle - Luxury Living Experience"
+              class="lifestyle-image"
+              loading="lazy"
+              width="1200"
+              height="800"
+            />
+            <div class="lifestyle-overlay"></div>
+          </div>
+          <div class="lifestyle-content">
+            <h2 class="lifestyle-title" data-lang-key="sea_dar_lifestyle_title">
+              تجربة حياة استثنائية
+            </h2>
+            <p
+              class="lifestyle-description"
+              data-lang-key="sea_dar_lifestyle_desc"
+            >
+              استمتع بنمط حياة فريد يجمع بين الرفاهية والراحة على شاطئ البحر
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Location Section with Real Estate Map -->
+      <section id="location" class="location-section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title" data-lang-key="sea_dar_location_title">
+              الموقع
+            </h2>
+            <p
+              class="section-description"
+              data-lang-key="sea_dar_location_desc"
+            >
+              موقع استراتيجي في دمياط الجديدة
+            </p>
+          </div>
+          <div class="location-map-wrapper">
+            <img
+              src="../images/sea-dar/sea-dar4.jpeg"
+              alt="Sea Dar Location Map - New Damietta Real Estate Projects"
+              class="location-map"
+              loading="lazy"
+              width="1000"
+              height="750"
+            />
+            <div class="map-caption" data-lang-key="sea_dar_map_caption">
+              خريطة المشاريع العقارية في دمياط الجديدة - موقع Sea Dar
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="contact-section">
+        <div class="container">
+          <div class="section-header">
+            <span
+              class="section-label"
+              data-lang-key="contact_label"
+              aria-label="Contact section"
+              >تواصل معنا</span
+            >
+            <h2 class="section-title" data-lang-key="contact_title">
+              ابدأ رحلتك العقارية معنا
+            </h2>
+            <div class="section-divider"></div>
+            <p class="section-description" data-lang-key="contact_description">
+              نحن هنا لمساعدتك في تحقيق أهدافك العقارية
+            </p>
+          </div>
+          <div class="contact-content">
+            <div class="contact-info">
+              <div class="contact-card">
+                <div class="contact-icon" aria-hidden="true">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <h3 data-lang-key="contact_address_title">العنوان</h3>
+                <p data-lang-key="contact_address">
+                  بيت الوطن<br />شارع صلاح سالم<br />156 B
+                </p>
+              </div>
+              <div class="contact-card">
+                <div class="contact-icon" aria-hidden="true">
+                  <i class="fas fa-phone-alt"></i>
+                </div>
+                <h3 data-lang-key="contact_phone_title">الهاتف</h3>
+                <p dir="ltr">010 66053511</p>
+                <p data-lang-key="contact_phone_hours">
+                  متاح من 9 صباحاً - 8 مساءً
+                </p>
+              </div>
+              <div class="contact-card">
+                <div class="contact-icon" aria-hidden="true">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <h3 data-lang-key="contact_email_title">البريد الإلكتروني</h3>
+                <p>rimalrealestate1@gmail.com</p>
+                <p data-lang-key="contact_email_response">نرد خلال 24 ساعة</p>
+              </div>
+              <div
+                class="social-links"
+                role="list"
+                aria-label="Social media links"
+              >
+                <a
+                  href="https://www.facebook.com/people/RIMAL/100064050394551/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-link"
+                  aria-label="Visit our Facebook page"
+                  ><i class="fab fa-facebook-f" aria-hidden="true"></i
+                ></a>
+                <a
+                  href="https://www.instagram.com/rimal.new.damietta?igsh=MW5uaWloYjV2ajg1OQ%3D%3D&utm_source=qr"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-link"
+                  aria-label="Visit our Instagram profile"
+                  ><i class="fab fa-instagram" aria-hidden="true"></i
+                ></a>
+                <a
+                  href="https://wa.me/201066053511"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-link"
+                  aria-label="Contact us on WhatsApp"
+                  ><i class="fab fa-whatsapp" aria-hidden="true"></i
+                ></a>
+                <a
+                  href="http://www.linkedin.com/in/rimal-real-estate-0bb383204"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-link"
+                  aria-label="Visit our LinkedIn page"
+                  ><i class="fab fa-linkedin-in" aria-hidden="true"></i
+                ></a>
+                <a
+                  href="https://x.com/rimal_realestat?s=21"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-link"
+                  aria-label="Visit our Twitter profile"
+                  ><i class="fab fa-twitter" aria-hidden="true"></i
+                ></a>
+                <a
+                  href="https://www.tiktok.com/@rimal_real_estate?_t=zs-90w6dgp7bzg&_r=1"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-link"
+                  aria-label="Visit our TikTok profile"
+                  ><i class="fab fa-tiktok" aria-hidden="true"></i
+                ></a>
+                <a
+                  href="https://youtube.com/@rimal-00?si=zfa1Ic6PKFDslXCp"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-link"
+                  aria-label="Visit our YouTube channel"
+                  ><i class="fab fa-youtube" aria-hidden="true"></i
+                ></a>
+              </div>
+            </div>
+            <div class="contact-form-wrapper">
+              <form
+                class="contact-form"
+                id="contactForm"
+                action="https://formsubmit.co/rimalrealestate1@gmail.com"
+                method="POST"
+              >
+                <!-- FormSubmit Configuration -->
+                <input type="hidden" name="form-type" value="contact" />
+                <input type="hidden" name="_captcha" value="false" />
+                <input
+                  type="hidden"
+                  name="_subject"
+                  value="رسالة جديدة من موقع رمال العقارية - Sea Dar"
+                />
+                <input type="hidden" name="_template" value="table" />
+                <input
+                  type="hidden"
+                  name="_autoresponse"
+                  value="شكراً لتواصلك مع رمال للاستثمار والتطوير العقاري. سنقوم بالرد عليك في أقرب وقت ممكن."
+                />
+
+                <div class="form-group">
+                  <label for="name" data-lang-key="form_name">الاسم</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    required
+                    aria-required="true"
+                  />
+                  <i class="fas fa-user" aria-hidden="true"></i>
+                </div>
+                <div class="form-group">
+                  <label for="email" data-lang-key="form_email"
+                    >البريد الإلكتروني</label
+                  >
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required
+                    aria-required="true"
+                  />
+                  <i class="fas fa-envelope" aria-hidden="true"></i>
+                </div>
+                <div class="form-group">
+                  <label for="phone" data-lang-key="form_phone"
+                    >رقم الهاتف</label
+                  >
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    required
+                    aria-required="true"
+                  />
+                  <i class="fas fa-phone" aria-hidden="true"></i>
+                </div>
+                <div class="form-group full-width">
+                  <label for="message" data-lang-key="form_message"
+                    >رسالتك</label
+                  >
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    required
+                    aria-required="true"
+                  ></textarea>
+                  <i class="fas fa-comment" aria-hidden="true"></i>
+                </div>
+                <button
+                  type="submit"
+                  class="submit-btn"
+                  aria-label="Submit contact form"
+                >
+                  <span data-lang-key="form_submit">إرسال الرسالة</span>
+                  <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                </button>
+              </form>
+            </div>
+          </div>
+          <div class="map-container">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3415.6745!2d31.658!3d31.452278!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMzHCsDI3JzA4LjIiTiAzMcKwMzknMzguNCJF!5e0!3m2!1sar!2seg!4v1234567890"
+              width="100%"
+              height="450"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              title="RIMAL Real Estate location map"
+              aria-label="Google Maps showing RIMAL Real Estate location"
+            >
+            </iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <div class="footer-logo">
+              <span class="logo-text" data-lang-key="logo_text">رمال</span>
+              <span class="logo-subtext" data-lang-key="logo_subtext"
+                >للاستثمار والتطوير العقاري</span
+              >
+            </div>
+            <p data-lang-key="footer_description">
+              شريكك الموثوق في التطوير العقاري بدمياط الجديدة. نقدم حلول عقارية
+              مبتكرة تناسب جميع احتياجات عملائنا.
+            </p>
+          </div>
+          <div class="footer-column">
+            <h3 data-lang-key="footer_quick_links">روابط سريعة</h3>
+            <ul>
+              <li>
+                <a href="../index.html#home" data-lang-key="nav_home"
+                  >الرئيسية</a
+                >
+              </li>
+              <li>
+                <a href="../index.html#about" data-lang-key="nav_about"
+                  >من نحن</a
+                >
+              </li>
+              <li>
+                <a href="../index.html#services" data-lang-key="nav_services"
+                  >خدماتنا</a
+                >
+              </li>
+              <li>
+                <a href="../index.html#projects" data-lang-key="nav_projects"
+                  >مشاريعنا</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3 data-lang-key="footer_services">خدماتنا</h3>
+            <ul>
+              <li>
+                <a
+                  href="../index.html#services"
+                  data-lang-key="footer_service_1"
+                  >شراء العقارات</a
+                >
+              </li>
+              <li>
+                <a
+                  href="../index.html#services"
+                  data-lang-key="footer_service_2"
+                  >بيع العقارات</a
+                >
+              </li>
+              <li>
+                <a
+                  href="../index.html#services"
+                  data-lang-key="footer_service_3"
+                  >تبديل العقارات</a
+                >
+              </li>
+              <li>
+                <a
+                  href="../index.html#services"
+                  data-lang-key="footer_service_4"
+                  >الاستشارات العقارية</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3 data-lang-key="footer_contact">تواصل معنا</h3>
+            <ul class="contact-list">
+              <li>
+                <i class="fas fa-map-marker-alt"></i>
+                <span data-lang-key="contact_address"
+                  >بيت الوطن - شارع صلاح سالم - 156 B</span
+                >
+              </li>
+              <li>
+                <i class="fas fa-phone"></i> <span dir="ltr">010 66053511</span>
+              </li>
+              <li>
+                <i class="fas fa-envelope"></i> rimalrealestate1@gmail.com
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p data-lang-key="footer_copyright">
+            &copy; 2025 رمال للاستثمار والتطوير العقاري. جميع الحقوق محفوظة.
+          </p>
+          <div
+            class="footer-social"
+            role="list"
+            aria-label="Social media links"
+          >
+            <a
+              href="https://www.facebook.com/people/RIMAL/100064050394551/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+              ><i class="fab fa-facebook-f" aria-hidden="true"></i
+            ></a>
+            <a
+              href="https://www.instagram.com/rimal.new.damietta?igsh=MW5uaWloYjV2ajg1OQ%3D%3D&utm_source=qr"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+              ><i class="fab fa-instagram" aria-hidden="true"></i
+            ></a>
+            <a
+              href="https://wa.me/201066053511"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="WhatsApp"
+              ><i class="fab fa-whatsapp" aria-hidden="true"></i
+            ></a>
+            <a
+              href="http://www.linkedin.com/in/rimal-real-estate-0bb383204"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+              ><i class="fab fa-linkedin-in" aria-hidden="true"></i
+            ></a>
+            <a
+              href="https://x.com/rimal_realestat?s=21"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Twitter"
+              ><i class="fab fa-twitter" aria-hidden="true"></i
+            ></a>
+            <a
+              href="https://www.tiktok.com/@rimal_real_estate?_t=zs-90w6dgp7bzg&_r=1"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="TikTok"
+              ><i class="fab fa-tiktok" aria-hidden="true"></i
+            ></a>
+            <a
+              href="https://youtube.com/@rimal-00?si=zfa1Ic6PKFDslXCp"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="YouTube"
+              ><i class="fab fa-youtube" aria-hidden="true"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="scroll-to-top" aria-label="Scroll to top">
+      <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- Scripts -->
+    <!-- Main site JavaScript - includes language switching and base functionality -->
+    <script src="../script.js"></script>
+    <!-- Show page specific JavaScript - includes animations and project translations -->
+    <script src="assets/show.js"></script>
+  </body>
+</html>

@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sea Dar Integration Test</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 20px;
+        background: #f5f5f5;
+      }
+      .test-section {
+        background: white;
+        padding: 20px;
+        margin: 20px 0;
+        border-radius: 8px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      }
+      .test-item {
+        padding: 10px;
+        margin: 10px 0;
+        border-left: 4px solid #ddd;
+        padding-left: 15px;
+      }
+      .test-item.pass {
+        border-left-color: #4caf50;
+        background: #f1f8f4;
+      }
+      .test-item.fail {
+        border-left-color: #f44336;
+        background: #fef1f0;
+      }
+      .test-item.warning {
+        border-left-color: #ff9800;
+        background: #fff8f0;
+      }
+      h1 {
+        color: #333;
+      }
+      h2 {
+        color: #666;
+        border-bottom: 2px solid #ddd;
+        padding-bottom: 10px;
+      }
+      .status {
+        font-weight: bold;
+        margin-right: 10px;
+      }
+      .pass .status {
+        color: #4caf50;
+      }
+      .fail .status {
+        color: #f44336;
+      }
+      .warning .status {
+        color: #ff9800;
+      }
+      button {
+        background: #2196f3;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 16px;
+        margin: 10px 5px;
+      }
+      button:hover {
+        background: #1976d2;
+      }
+      .summary {
+        background: #e3f2fd;
+        padding: 15px;
+        border-radius: 8px;
+        margin: 20px 0;
+      }
+      .summary h3 {
+        margin-top: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>🧪 Sea Dar Page Integration Test</h1>
+
+    <div class="summary">
+      <h3>Test Summary</h3>
+      <p><strong>Total Tests:</strong> <span id="totalTests">0</span></p>
+      <p><strong>Passed:</strong> <span id="passedTests">0</span></p>
+      <p><strong>Failed:</strong> <span id="failedTests">0</span></p>
+      <p><strong>Warnings:</strong> <span id="warningTests">0</span></p>
+    </div>
+
+    <button onclick="runAllTests()">Run All Tests</button>
+    <button onclick="window.open('project-details/sea-dar-new.html', '_blank')">
+      Open Sea Dar Page
+    </button>
+
+    <div id="testResults"></div>
+
+    <script>
+      let testResults = [];
+
+      function addTest(name, status, message) {
+        testResults.push({ name, status, message });
+      }
+
+      function displayResults() {
+        const container = document.getElementById("testResults");
+        container.innerHTML = "";
+
+        const sections = {
+          "HTML Structure": [],
+          Images: [],
+          Translations: [],
+          Navigation: [],
+          Accessibility: [],
+          Performance: [],
+        };
+
+        testResults.forEach((test) => {
+          let section = "HTML Structure";
+          if (test.name.includes("Image")) section = "Images";
+          if (
+            test.name.includes("Translation") ||
+            test.name.includes("Language")
+          )
+            section = "Translations";
+          if (test.name.includes("Navigation") || test.name.includes("Link"))
+            section = "Navigation";
+          if (
+            test.name.includes("Accessibility") ||
+            test.name.includes("ARIA") ||
+            test.name.includes("Alt")
+          )
+            section = "Accessibility";
+          if (
+            test.name.includes("Performance") ||
+            test.name.includes("Loading")
+          )
+            section = "Performance";
+
+          sections[section].push(test);
+        });
+
+        Object.keys(sections).forEach((sectionName) => {
+          if (sections[sectionName].length > 0) {
+            const sectionDiv = document.createElement("div");
+            sectionDiv.className = "test-section";
+            sectionDiv.innerHTML = `<h2>${sectionName}</h2>`;
+
+            sections[sectionName].forEach((test) => {
+              const testDiv = document.createElement("div");
+              testDiv.className = `test-item ${test.status}`;
+              testDiv.innerHTML = `
+                            <span class="status">${
+                              test.status === "pass"
+                                ? "✅"
+                                : test.status === "fail"
+                                ? "❌"
+                                : "⚠️"
+                            }</span>
+                            <strong>${test.name}</strong>
+                            <p>${test.message}</p>
+                        `;
+              sectionDiv.appendChild(testDiv);
+            });
+
+            container.appendChild(sectionDiv);
+          }
+        });
+
+        // Update summary
+        const passed = testResults.filter((t) => t.status === "pass").length;
+        const failed = testResults.filter((t) => t.status === "fail").length;
+        const warnings = testResults.filter(
+          (t) => t.status === "warning"
+        ).length;
+
+        document.getElementById("totalTests").textContent = testResults.length;
+        document.getElementById("passedTests").textContent = passed;
+        document.getElementById("failedTests").textContent = failed;
+        document.getElementById("warningTests").textContent = warnings;
+      }
+
+      async function runAllTests() {
+        testResults = [];
+
+        try {
+          const response = await fetch("project-details/sea-dar-new.html");
+          const html = await response.text();
+          const parser = new DOMParser();
+          const doc = parser.parseFromString(html, "text/html");
+
+          // Test 1: HTML Structure
+          const hasNav = doc.querySelector("nav.navbar") !== null;
+          addTest(
+            "Navigation Bar",
+            hasNav ? "pass" : "fail",
+            hasNav ? "Navigation bar found" : "Navigation bar missing"
+          );
+
+          const hasHero = doc.querySelector(".hero") !== null;
+          addTest(
+            "Hero Section",
+            hasHero ? "pass" : "fail",
+            hasHero ? "Hero section found" : "Hero section missing"
+          );
+
+          const hasIntro = doc.querySelector("#project-intro") !== null;
+          addTest(
+            "Introduction Section",
+            hasIntro ? "pass" : "fail",
+            hasIntro
+              ? "Introduction section found"
+              : "Introduction section missing"
+          );
+
+          const hasAmenities = doc.querySelector("#amenities") !== null;
+          addTest(
+            "Amenities Section",
+            hasAmenities ? "pass" : "fail",
+            hasAmenities
+              ? "Amenities section found"
+              : "Amenities section missing"
+          );
+
+          const hasLifestyle = doc.querySelector("#lifestyle") !== null;
+          addTest(
+            "Lifestyle Section",
+            hasLifestyle ? "pass" : "fail",
+            hasLifestyle
+              ? "Lifestyle section found"
+              : "Lifestyle section missing"
+          );
+
+          const hasLocation = doc.querySelector("#location") !== null;
+          addTest(
+            "Location Section",
+            hasLocation ? "pass" : "fail",
+            hasLocation ? "Location section found" : "Location section missing"
+          );
+
+          const hasContact = doc.querySelector("#contact") !== null;
+          addTest(
+            "Contact Section",
+            hasContact ? "pass" : "fail",
+            hasContact ? "Contact section found" : "Contact section missing"
+          );
+
+          const hasFooter = doc.querySelector("footer") !== null;
+          addTest(
+            "Footer",
+            hasFooter ? "pass" : "fail",
+            hasFooter ? "Footer found" : "Footer missing"
+          );
+
+          // Test 2: Images
+          const images = [
+            { src: "sea-dar1.jpeg", name: "Master Plan Image" },
+            { src: "sea-dar2.jpeg", name: "Swimming Pool Image" },
+            { src: "sea-dar3.jpeg", name: "Lifestyle Image" },
+            { src: "sea-dar4.jpeg", name: "Location Map Image" },
+          ];
+
+          images.forEach((img) => {
+            const found = doc.querySelector(`img[src*="${img.src}"]`) !== null;
+            addTest(
+              img.name,
+              found ? "pass" : "fail",
+              found ? `${img.name} found in HTML` : `${img.name} missing`
+            );
+          });
+
+          // Test 3: Translations
+          const translationKeys = [
+            "sea_dar_hero_title",
+            "sea_dar_intro_title",
+            "sea_dar_amenities_title",
+            "sea_dar_lifestyle_title",
+            "sea_dar_location_title",
+          ];
+
+          translationKeys.forEach((key) => {
+            const found =
+              doc.querySelector(`[data-lang-key="${key}"]`) !== null;
+            addTest(
+              `Translation Key: ${key}`,
+              found ? "pass" : "fail",
+              found
+                ? `Translation key ${key} found`
+                : `Translation key ${key} missing`
+            );
+          });
+
+          // Test 4: Language Switcher
+          const langSwitcher = doc.querySelector("#langSwitcher") !== null;
+          addTest(
+            "Language Switcher Button",
+            langSwitcher ? "pass" : "fail",
+            langSwitcher
+              ? "Language switcher button found"
+              : "Language switcher button missing"
+          );
+
+          // Test 5: Navigation Links
+          const navLinks = doc.querySelectorAll(".nav-link");
+          addTest(
+            "Navigation Links",
+            navLinks.length > 0 ? "pass" : "fail",
+            `Found ${navLinks.length} navigation links`
+          );
+
+          // Test 6: Contact Form
+          const contactForm = doc.querySelector("#contactForm") !== null;
+          addTest(
+            "Contact Form",
+            contactForm ? "pass" : "fail",
+            contactForm ? "Contact form found" : "Contact form missing"
+          );
+
+          const formFields = ["name", "email", "phone", "message"];
+          formFields.forEach((field) => {
+            const found = doc.querySelector(`#${field}`) !== null;
+            addTest(
+              `Form Field: ${field}`,
+              found ? "pass" : "fail",
+              found ? `${field} field found` : `${field} field missing`
+            );
+          });
+
+          // Test 7: Accessibility
+          const altTexts = doc.querySelectorAll("img[alt]");
+          addTest(
+            "Image Alt Texts",
+            altTexts.length >= 4 ? "pass" : "warning",
+            `Found ${altTexts.length} images with alt text`
+          );
+
+          const ariaLabels = doc.querySelectorAll("[aria-label]");
+          addTest(
+            "ARIA Labels",
+            ariaLabels.length > 0 ? "pass" : "warning",
+            `Found ${ariaLabels.length} elements with ARIA labels`
+          );
+
+          const headings = doc.querySelectorAll("h1, h2, h3");
+          addTest(
+            "Heading Structure",
+            headings.length > 0 ? "pass" : "fail",
+            `Found ${headings.length} headings`
+          );
+
+          // Test 8: Meta Tags
+          const metaDescription =
+            doc.querySelector('meta[name="description"]') !== null;
+          addTest(
+            "Meta Description",
+            metaDescription ? "pass" : "warning",
+            metaDescription
+              ? "Meta description found"
+              : "Meta description missing"
+          );
+
+          const ogTags = doc.querySelectorAll('meta[property^="og:"]');
+          addTest(
+            "Open Graph Tags",
+            ogTags.length > 0 ? "pass" : "warning",
+            `Found ${ogTags.length} Open Graph tags`
+          );
+
+          // Test 9: Project Data Attribute
+          const projectAttr = doc.body.getAttribute("data-project");
+          addTest(
+            "Project Data Attribute",
+            projectAttr === "sea-dar" ? "pass" : "fail",
+            projectAttr === "sea-dar"
+              ? "Correct project attribute"
+              : `Wrong project attribute: ${projectAttr}`
+          );
+
+          // Test 10: Social Media Links
+          const socialLinks = doc.querySelectorAll(".social-link");
+          addTest(
+            "Social Media Links",
+            socialLinks.length >= 5 ? "pass" : "warning",
+            `Found ${socialLinks.length} social media links`
+          );
+
+          // Test 11: Responsive Meta Tag
+          const viewport = doc.querySelector('meta[name="viewport"]');
+          addTest(
+            "Viewport Meta Tag",
+            viewport !== null ? "pass" : "fail",
+            viewport ? "Viewport meta tag found" : "Viewport meta tag missing"
+          );
+
+          // Test 12: CSS Files
+          const cssLinks = doc.querySelectorAll('link[rel="stylesheet"]');
+          addTest(
+            "CSS Files",
+            cssLinks.length >= 3 ? "pass" : "warning",
+            `Found ${cssLinks.length} CSS files`
+          );
+
+          // Test 13: JavaScript Files
+          const scripts = doc.querySelectorAll("script[src]");
+          addTest(
+            "JavaScript Files",
+            scripts.length >= 2 ? "pass" : "warning",
+            `Found ${scripts.length} JavaScript files`
+          );
+
+          displayResults();
+        } catch (error) {
+          addTest(
+            "File Loading",
+            "fail",
+            `Error loading file: ${error.message}`
+          );
+          displayResults();
+        }
+      }
+
+      // Run tests on page load
+      window.addEventListener("load", runAllTests);
+    </script>
+  </body>
+</html>

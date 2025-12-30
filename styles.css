@@ -7,8 +7,8 @@
 
 :root {
     /* Brand Colors */
-    --navy-blue: #1f3a4d;
-    --aqua-blue: #4ec3e0;
+    --navy-blue: #163861;
+    --aqua-blue: #163861;
     --light-aqua: #7dd4e8;
     --dark-navy: #152b38;
     --white: #ffffff;
@@ -133,6 +133,7 @@ button {
 .logo {
     display: flex;
     flex-direction: column;
+    align-items: center;
     gap: 2px;
     transition: var(--transition-normal);
 }
@@ -143,6 +144,9 @@ button {
     color: var(--white);
     transition: var(--transition-normal);
     text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
 }
 
 .navbar.scrolled .logo-text {
@@ -152,6 +156,8 @@ button {
     -webkit-text-fill-color: transparent;
     background-clip: text;
     text-shadow: none;
+    width: 50px;
+    height: 50px;
 }
 
 .logo-subtext {
@@ -919,10 +925,15 @@ button {
 }
 
 .about-content {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 60px;
+    display: flex;
+    justify-content: center;
     align-items: center;
+}
+
+.about-text {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
 }
 
 .about-text h3 {
@@ -941,23 +952,43 @@ button {
 
 .values-grid {
     display: grid;
-    gap: 20px;
-    margin-top: 40px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 50px;
+}
+
+@media (max-width: 992px) {
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .about-text {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-text h3 {
+        font-size: 24px;
+    }
 }
 
 .value-card {
     background: var(--light-gray);
-    padding: 25px;
-    border-radius: 16px;
+    padding: 35px 25px;
+    border-radius: 20px;
     display: flex;
-    gap: 20px;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
     transition: var(--transition-normal);
 }
 
 .value-card:hover {
     background: var(--white);
-    box-shadow: var(--shadow-md);
-    transform: translateX(-5px);
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-8px);
 }
 
 .value-icon {
